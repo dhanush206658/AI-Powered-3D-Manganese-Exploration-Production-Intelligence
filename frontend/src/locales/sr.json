@@ -1,0 +1,46 @@
+{
+  "app": {
+    "title": "MANGANEX 3D",
+    "subtitle": "Manganese Exploration & Production Planning ko AI + Satellite Intelligence",
+    "tagline": "See Beneath the Surface.",
+    "ministry": "Ministry of Steel Geological Intelligence Platform",
+    "demo_mode": "DEMO MODE — OFFLINE"
+  },
+  "nav": {
+    "overview": "Overview (ಅವಲೋಕನ)",
+    "digital_twin": "3D Digital Twin",
+    "prospectivity": "AI Prospectivity Score",
+    "production": "Production Outlook",
+    "shortfall": "Shortfall Intelligence (ಕೊರತೆ)",
+    "exploration": "Exploration Priorities",
+    "scenarios": "Scenario Simulator",
+    "datacenter": "Data Center",
+    "copilot": "AI Copilot",
+    "reports": "Reports & PDF",
+    "impact": "Impact & Architecture",
+    "responsible_ai": "Responsible AI"
+  },
+  "kpi": {
+    "mines": "Known Mines",
+    "high_potential": "High-Potential Zones",
+    "exploration_area": "Exploration Area",
+    "current_production": "Current Production",
+    "forecast_demand": "Forecast Demand (2030)",
+    "expected_shortfall": "Expected Shortfall",
+    "ai_confidence": "AI Confidence",
+    "data_quality": "Data Quality Score"
+  },
+  "disclaimer": {
+    "scientific": "Hai platform decision-support prototype. AI-generated prospectivity scores certified mineral reserves naahi, field geological survey and drilling validation zaroori.",
+    "translations_note": "Translations should be professionally reviewed before official government deployment."
+  },
+  "actions": {
+    "start_demo": "START 90-SEC DEMO",
+    "mission_control": "Mission Control",
+    "export_pdf": "Export PDF Report",
+    "export_csv": "Export CSV",
+    "run_scenario": "Simulate Scenario",
+    "reset_view": "Reset 3D View",
+    "close": "Close"
+  }
+}

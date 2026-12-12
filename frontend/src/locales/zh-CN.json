@@ -1,0 +1,46 @@
+{
+  "app": {
+    "title": "MANGANEX 3D",
+    "subtitle": "结合 AI 与卫星情报的锰矿勘探与生产规划平台",
+    "tagline": "洞察地表深处。",
+    "ministry": "钢铁部地质情报国家指挥中心",
+    "demo_mode": "演示模式 — 离线"
+  },
+  "nav": {
+    "overview": "全景概览",
+    "digital_twin": "3D 数字孪生",
+    "prospectivity": "AI 勘探潜力",
+    "production": "生产前景",
+    "shortfall": "缺口预测情报",
+    "exploration": "勘探优先级",
+    "scenarios": "推演模拟器",
+    "datacenter": "数据中心",
+    "copilot": "AI 智能助手",
+    "reports": "报告与 PDF",
+    "impact": "架构与社会影响",
+    "responsible_ai": "负责任 AI 声明"
+  },
+  "kpi": {
+    "mines": "已探明矿山",
+    "high_potential": "高潜力矿区",
+    "exploration_area": "勘探总面积",
+    "current_production": "当前年产量",
+    "forecast_demand": "预测需求量 (2030)",
+    "expected_shortfall": "预期 5 年缺口",
+    "ai_confidence": "AI 可信度评分",
+    "data_quality": "数据质量评分"
+  },
+  "disclaimer": {
+    "scientific": "本平台为决策支持原型。AI 生成的潜力评分及资源推测并非官方认证储量，需通过实地地质调查、钻探与实验室分析进一步验证。",
+    "translations_note": "在正式政府部署前，所有翻译均应由专业人员进行审核。"
+  },
+  "actions": {
+    "start_demo": "启动 90 秒演示",
+    "mission_control": "任务控制中心",
+    "export_pdf": "导出 PDF 报告",
+    "export_csv": "导出 CSV",
+    "run_scenario": "运行模拟",
+    "reset_view": "重置 3D 视角",
+    "close": "关闭"
+  }
+}

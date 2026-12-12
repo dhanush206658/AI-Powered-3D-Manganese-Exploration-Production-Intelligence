@@ -1,0 +1,46 @@
+{
+  "app": {
+    "title": "MANGANEX 3D",
+    "subtitle": "AI + Satellite Intelligence for Manganese Exploration & Production Planning",
+    "tagline": "See Beneath the Surface.",
+    "ministry": "MINISTRY OF STEEL INTELLIGENCE PLATFORM",
+    "demo_mode": "DEMO MODE — OFFLINE"
+  },
+  "nav": {
+    "overview": "Overview",
+    "digital_twin": "3D Digital Twin",
+    "prospectivity": "AI Prospectivity",
+    "production": "Production Outlook",
+    "shortfall": "Shortfall Intelligence",
+    "exploration": "Exploration Priorities",
+    "scenarios": "What-If Simulator",
+    "datacenter": "Data Center",
+    "copilot": "AI Copilot",
+    "reports": "Reports & PDF",
+    "impact": "Impact & Architecture",
+    "responsible_ai": "Responsible AI"
+  },
+  "kpi": {
+    "mines": "Known Mines",
+    "high_potential": "High-Potential Zones",
+    "exploration_area": "Exploration Area",
+    "current_production": "Current Production",
+    "forecast_demand": "Forecast Demand (2030)",
+    "expected_shortfall": "Expected 5-Yr Shortfall",
+    "ai_confidence": "AI Confidence",
+    "data_quality": "Data Quality Score"
+  },
+  "disclaimer": {
+    "scientific": "This platform is a decision-support prototype. AI-generated prospectivity scores and resource estimates are not certified mineral reserves and must be validated through geological surveys, field investigation, drilling, laboratory analysis, and applicable regulatory processes.",
+    "translations_note": "Translations should be professionally reviewed before official government deployment."
+  },
+  "actions": {
+    "start_demo": "START 90-SEC DEMO",
+    "mission_control": "Mission Control",
+    "export_pdf": "Export PDF Report",
+    "export_csv": "Export CSV",
+    "run_scenario": "Simulate Scenario",
+    "reset_view": "Reset 3D View",
+    "close": "Close"
+  }
+}
